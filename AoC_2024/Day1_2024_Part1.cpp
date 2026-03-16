@@ -8,8 +8,8 @@ int main(){
     //Read file input into two vectors
     string line;
     vector<string> input;
-    //Todo: Find a way for the relative path to be sufficient
-    ifstream Readfile("AoC_2024\\Input Files\\D1.txt");
+    
+    ifstream Readfile("Input Files\\D1.txt");
     while (getline(Readfile,line)){
         input.push_back(line);
     }
